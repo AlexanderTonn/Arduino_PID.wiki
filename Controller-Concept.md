@@ -1,6 +1,4 @@
-> **Wiki navigation:** [Controller Concept](ControllerConcept) · [Header File](HeaderFile) · [Source File](SourceFile) · [API Reference](API-Reference) · [Detailed Calc Flow](DetailedCalcFlow) · [Example Configuration](ExampleConfiguration) · [Recommended Tuning Procedure](RecommendedTuningProcedure) · [Important Notes](ImportantNotes)
 
----
 # PID Controller
 
 A robust Arduino-compatible PID controller implementation with improved behavior for slow or overshoot-prone processes.
